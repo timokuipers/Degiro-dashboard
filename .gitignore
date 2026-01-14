@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+
+# Local environments
+.venv/
+venv/
+env/
+
+# Local data
+my_stock_data/
+Account*.csv
+Stock_info*.csv
+
+# Local machine config
+config_local.py
