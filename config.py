@@ -33,7 +33,7 @@ def resolve_data_profile(profile: str) -> dict[str, str]:
 
 # Change this ONE line to switch between "sample" and "personal".
 # Optional: set env var `DEGIRO_PROFILE` to avoid editing code.
-DATA_PROFILE = os.getenv("DEGIRO_PROFILE", "personal")
+DATA_PROFILE = os.getenv("DEGIRO_PROFILE", "sample")
 
 _paths = resolve_data_profile(DATA_PROFILE)
 

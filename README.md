@@ -4,6 +4,23 @@ Dash dashboard to analyze a DeGiro transactions export using locally stored pric
 
 How it works: `HOW_IT_WORKS.md`
 
+## Screenshots
+
+Add screenshots to `docs/screenshots/` (PNG recommended) with these filenames:
+- `01-holdings.png`
+- `02-performance.png`
+- `03-attribution.png`
+- `04-stock-details.png`
+- `05-cashflow.png`
+
+They will render here once added:
+
+![Holdings](docs/screenshots/01-holdings.png)
+![Performance](docs/screenshots/02-performance.png)
+![Attribution](docs/screenshots/03-attribution.png)
+![Stock Details](docs/screenshots/04-stock-details.png)
+![Cash Flow](docs/screenshots/05-cashflow.png)
+
 ## Setup
 
 1. Create and activate a virtual environment (recommended).
